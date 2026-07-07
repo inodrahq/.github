@@ -23,4 +23,4 @@ Inodra is Sui-native RPC and data infrastructure, live on mainnet and testnet si
 
 ## Get started
 
-Free tier: 1M credits/month, no credit card. → [inodra.com](https://inodra.com) · [Docs](https://docs.inodra.com) · [Discord](https://dc.gg/inodra) · [X](https://x.com/inodra)
+Free tier: 1M credits/month, no credit card. → [inodra.com](https://inodra.com) · [Docs](https://docs.inodra.com) · [Discord](https://dc.gg/inodra) · [X](https://x.com/InodraHQ)
