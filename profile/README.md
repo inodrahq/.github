@@ -1,3 +1,5 @@
+<img width="1280" height="640" alt="ASSETS!github-social-1280" src="https://github.com/user-attachments/assets/3a4abc16-fbd7-4e74-8d32-231f0f5e010d" />
+
 # Inodra
 
 **The full-stack Sui data layer — gRPC, GraphQL, JSON-RPC compatibility, Warp streaming, webhooks, dedicated nodes, and full archival history behind one API key.**
